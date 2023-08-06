@@ -1,0 +1,6 @@
+title: Example Auto Complete Site
+module:
+  imports:
+    - path: github.com/faetools/module-auto-complete
+build:
+  writeStats: true
