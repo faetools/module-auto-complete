@@ -4,3 +4,4 @@ module:
     - path: github.com/faetools/module-auto-complete
 build:
   writeStats: true
+

@@ -1,7 +1,11 @@
 {
   "htmlElements": {
     "tags": [],
-    "classes": [],
+    "classes": [
+      "autocomplete-suggestion",
+      "autocomplete-suggestions",
+      "selected"
+    ],
     "ids": []
   }
 }
