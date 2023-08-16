@@ -1,6 +1,6 @@
 module github.com/faetools/module-auto-complete/exampleSite
 
-go 1.20
+go 1.21.0
 
 replace github.com/faetools/module-auto-complete => ../
 
