@@ -1,8 +1,8 @@
 module github.com/faetools/module-auto-complete
 
-go 1.21.1
+go 1.21.3
 
 require (
-	github.com/faetools/module-css-bundler v0.0.0-20230929213230-863263410341 // indirect
-	github.com/faetools/module-js-bundler v0.0.0-20230929213215-7c272383d072 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20231027154931-f3641bf38408 // indirect
+	github.com/faetools/module-js-bundler v0.0.0-20231027154908-0435b3467a1c // indirect
 )
