@@ -14,6 +14,8 @@ github.com/faetools/module-css-bundler v0.0.0-20261221230655-89bf092544b6 h1:MNz
 github.com/faetools/module-css-bundler v0.0.0-20261221230655-89bf092544b6/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/faetools/module-css-bundler v0.0.0-20261222050626-40aaad3ceaa4 h1:QEBK04O5KZJ2qhX7RDMJTKntDInGMKtwVmk5lEoiY98=
 github.com/faetools/module-css-bundler v0.0.0-20261222050626-40aaad3ceaa4/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
+github.com/faetools/module-css-bundler v0.0.0-20261222170746-303a4324716d h1:MfTxFkz2H0Kcp3zHMOVhXVR8/BDk4Idli20XUkJAc4Q=
+github.com/faetools/module-css-bundler v0.0.0-20261222170746-303a4324716d/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/faetools/module-js-bundler v0.0.0-20241220162225-b23cd970e527 h1:seXKtb+YBbkbZOx8y1nf5/wjaLeDgcrxT6dA00b6Yws=
 github.com/faetools/module-js-bundler v0.0.0-20241220162225-b23cd970e527/go.mod h1:6+HfevUtgQCFfbY0xecm7jhlELamnp1Xnz2r3MOFtWY=
 github.com/faetools/module-js-bundler v0.0.0-20261218170622-9cd49d89ad25 h1:U0gTpgQ6c0D1nijCMC0ziHgY2d1YLlTSSuBPCSpm6UU=
@@ -26,3 +28,5 @@ github.com/faetools/module-js-bundler v0.0.0-20261221050511-9ac9be068a0e h1:VMsT
 github.com/faetools/module-js-bundler v0.0.0-20261221050511-9ac9be068a0e/go.mod h1:6+HfevUtgQCFfbY0xecm7jhlELamnp1Xnz2r3MOFtWY=
 github.com/faetools/module-js-bundler v0.0.0-20261222050542-65d268a78f3f h1:MHgWVstTq2S41BkIU+HSVjiNFhZnbefPSk97uwTl5+c=
 github.com/faetools/module-js-bundler v0.0.0-20261222050542-65d268a78f3f/go.mod h1:6+HfevUtgQCFfbY0xecm7jhlELamnp1Xnz2r3MOFtWY=
+github.com/faetools/module-js-bundler v0.0.0-20261222170704-649400fd4b05 h1:mAGMr4neRFpddeSw/6gLUWQh190DE+E5GPgM4StCpiM=
+github.com/faetools/module-js-bundler v0.0.0-20261222170704-649400fd4b05/go.mod h1:6+HfevUtgQCFfbY0xecm7jhlELamnp1Xnz2r3MOFtWY=
