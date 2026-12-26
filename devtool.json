@@ -1,7 +1,9 @@
 {
+	"description": "Hugo module that lists suggestions under a search box as a visitor types, with the JavaScript-autoComplete script by Pixabay.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261224221952-8eef931b102f",
+	"devtoolVersion": "v0.0.0-20261226115944-83435e7a29d0",
 	"kind": "hugo",
+	"reviewed": "2026-12-26T15:06:14Z",
 	"private": true,
 	"tools": {
 		"gotmplfmt": "v0.5.0",
