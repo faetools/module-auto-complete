@@ -6,6 +6,6 @@ replace github.com/faetools/module-auto-complete => ../
 
 require (
 	github.com/faetools/module-auto-complete v0.0.0-20230806175748-5feb657efbea // indirect
-	github.com/faetools/module-css-bundler v0.0.0-20261229180854-9e134cf4c08a // indirect
-	github.com/faetools/module-js-bundler v0.0.0-20261229180852-8afa76fc3b68 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20261229204618-28348f3e8699 // indirect
+	github.com/faetools/module-js-bundler v0.0.0-20261229204618-ed25bcf46d45 // indirect
 )
